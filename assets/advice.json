@@ -1,0 +1,130 @@
+{
+  "Early_blight": {
+    "en": {
+      "name": "Early Blight",
+      "about": "A fungal disease (Alternaria) that usually starts on older, lower leaves.",
+      "symptoms": ["Brown spots with rings, like a target", "Yellow area around the spots", "Lower leaves dry and fall"],
+      "treatment": ["Remove and destroy badly affected leaves", "Spray a fungicide such as mancozeb or chlorothalonil, as written on the label", "Repeat after 7-10 days if the spots keep spreading"],
+      "prevention": ["Water at the base, not on the leaves", "Keep space between plants for air", "Rotate crops: no tomato, potato or chilli in the same field next season"]
+    },
+    "ur": {
+      "name": "اگیتی جھلساؤ (ارلی بلائٹ)",
+      "about": "یہ پھپھوندی کی بیماری ہے جو عام طور پر نیچے کے پرانے پتوں سے شروع ہوتی ہے۔",
+      "symptoms": ["پتوں پر بھورے دھبے جن میں دائرے ہوتے ہیں", "دھبوں کے گرد پیلا حصہ", "نیچے کے پتے سوکھ کر گر جاتے ہیں"],
+      "treatment": ["زیادہ متاثرہ پتے توڑ کر ضائع کریں", "مینکوزیب یا کلوروتھالونل جیسی پھپھوندی کش دوا لیبل کے مطابق سپرے کریں", "اگر دھبے بڑھتے رہیں تو 7 سے 10 دن بعد دوبارہ سپرے کریں"],
+      "prevention": ["پانی پودے کی جڑ میں دیں، پتوں پر نہیں", "پودوں کے درمیان فاصلہ رکھیں تاکہ ہوا گزرے", "اگلے سیزن اسی کھیت میں ٹماٹر، آلو یا مرچ نہ لگائیں"]
+    }
+  },
+  "Late_blight": {
+    "en": {
+      "name": "Late Blight",
+      "about": "A fast-spreading disease (Phytophthora) that loves cool, wet weather. It can destroy a field in days.",
+      "symptoms": ["Large dark, wet-looking patches on leaves", "White fuzzy growth under the leaf in damp weather", "Brown patches on stems and fruit"],
+      "treatment": ["Act quickly: remove and destroy infected plants", "Spray a fungicide for late blight such as metalaxyl + mancozeb, as written on the label", "Spray nearby healthy plants too to protect them"],
+      "prevention": ["Avoid watering in the evening", "Do not leave infected plants or potatoes lying in the field", "Check plants often in cool, rainy weather"]
+    },
+    "ur": {
+      "name": "پچھیتی جھلساؤ (لیٹ بلائٹ)",
+      "about": "یہ تیزی سے پھیلنے والی بیماری ہے جو ٹھنڈے اور نم موسم میں بڑھتی ہے اور چند دنوں میں کھیت تباہ کر سکتی ہے۔",
+      "symptoms": ["پتوں پر بڑے گہرے گیلے سے دھبے", "نم موسم میں پتے کے نیچے سفید روئی جیسی تہہ", "تنے اور پھل پر بھورے دھبے"],
+      "treatment": ["فوراً متاثرہ پودے نکال کر ضائع کریں", "میٹالیکسل اور مینکوزیب والی دوا لیبل کے مطابق سپرے کریں", "قریب کے صحت مند پودوں پر بھی سپرے کریں"],
+      "prevention": ["شام کے وقت پانی نہ دیں", "متاثرہ پودے یا آلو کھیت میں نہ چھوڑیں", "ٹھنڈے اور بارش والے موسم میں پودوں کو بار بار دیکھیں"]
+    }
+  },
+  "Septoria_leaf_spot": {
+    "en": {
+      "name": "Septoria Leaf Spot",
+      "about": "A fungal disease that makes many small spots, starting on lower leaves.",
+      "symptoms": ["Many small round spots with grey centres and dark edges", "Tiny black dots inside the spots", "Leaves turn yellow and fall"],
+      "treatment": ["Remove infected lower leaves", "Spray chlorothalonil, mancozeb or a copper fungicide, as written on the label"],
+      "prevention": ["Keep leaves dry; water at the base", "Mulch the soil so water does not splash onto leaves", "Remove weeds and old crop waste"]
+    },
+    "ur": {
+      "name": "سیپٹوریا پتوں کے دھبے",
+      "about": "یہ پھپھوندی کی بیماری ہے جس میں نیچے کے پتوں پر بہت سے چھوٹے دھبے بنتے ہیں۔",
+      "symptoms": ["بہت سے چھوٹے گول دھبے جن کا درمیان سرمئی اور کنارہ گہرا ہوتا ہے", "دھبوں کے اندر چھوٹے کالے نقطے", "پتے پیلے ہو کر گر جاتے ہیں"],
+      "treatment": ["نیچے کے متاثرہ پتے توڑ دیں", "کلوروتھالونل، مینکوزیب یا کاپر والی دوا لیبل کے مطابق سپرے کریں"],
+      "prevention": ["پتوں کو خشک رکھیں اور پانی جڑ میں دیں", "مٹی پر ملچ بچھائیں تاکہ پانی کے چھینٹے پتوں پر نہ پڑیں", "جڑی بوٹیاں اور پرانی فصل کا کچرا صاف کریں"]
+    }
+  },
+  "Bacterial_spot": {
+    "en": {
+      "name": "Bacterial Spot",
+      "about": "A bacterial disease that spreads with rain splash, wet leaves and infected seed.",
+      "symptoms": ["Small dark, greasy-looking spots on leaves", "Spots may have a yellow ring", "Raised scabby spots on fruit"],
+      "treatment": ["Remove badly infected leaves", "Spray a copper-based bactericide (copper hydroxide or copper oxychloride), as written on the label", "Do not work in the field when plants are wet"],
+      "prevention": ["Use certified, disease-free seed", "Avoid overhead watering", "Clean tools and hands between plants"]
+    },
+    "ur": {
+      "name": "بیکٹیریل دھبے",
+      "about": "یہ بیکٹیریا کی بیماری ہے جو بارش کے چھینٹوں، گیلے پتوں اور متاثرہ بیج سے پھیلتی ہے۔",
+      "symptoms": ["پتوں پر چھوٹے گہرے چکنے سے دھبے", "دھبوں کے گرد پیلا دائرہ ہو سکتا ہے", "پھل پر ابھرے ہوئے کھردرے دھبے"],
+      "treatment": ["زیادہ متاثرہ پتے توڑ دیں", "کاپر ہائیڈرو آکسائیڈ یا کاپر آکسی کلورائیڈ والی دوا لیبل کے مطابق سپرے کریں", "جب پودے گیلے ہوں تو کھیت میں کام نہ کریں"],
+      "prevention": ["تصدیق شدہ اور صحت مند بیج استعمال کریں", "اوپر سے فوارے والا پانی نہ دیں", "ایک پودے سے دوسرے پودے پر جانے سے پہلے اوزار اور ہاتھ صاف کریں"]
+    }
+  },
+  "Leaf_mold": {
+    "en": {
+      "name": "Leaf Mold",
+      "about": "A fungal disease common in humid places such as tunnels and greenhouses.",
+      "symptoms": ["Pale yellow patches on the top of leaves", "Olive-green or brown velvet growth under the leaf", "Leaves curl, dry and fall"],
+      "treatment": ["Improve air flow and lower humidity (open tunnel sides)", "Remove infected leaves", "Spray chlorothalonil or a copper fungicide, as written on the label"],
+      "prevention": ["Do not plant too close", "Water in the morning", "Clean the tunnel after the season"]
+    },
+    "ur": {
+      "name": "پتوں کی پھپھوندی (لیف مولڈ)",
+      "about": "یہ پھپھوندی کی بیماری ہے جو ٹنل اور گرین ہاؤس جیسی نم جگہوں پر زیادہ ہوتی ہے۔",
+      "symptoms": ["پتوں کے اوپر ہلکے پیلے دھبے", "پتے کے نیچے زیتونی سبز یا بھوری مخملی تہہ", "پتے مڑ کر سوکھتے اور گر جاتے ہیں"],
+      "treatment": ["ہوا کا گزر بہتر کریں اور نمی کم کریں (ٹنل کے اطراف کھولیں)", "متاثرہ پتے توڑ دیں", "کلوروتھالونل یا کاپر والی دوا لیبل کے مطابق سپرے کریں"],
+      "prevention": ["پودے بہت قریب نہ لگائیں", "صبح کے وقت پانی دیں", "سیزن کے بعد ٹنل صاف کریں"]
+    }
+  },
+  "Yellow_Leaf_Curl_Virus": {
+    "en": {
+      "name": "Tomato Yellow Leaf Curl Virus",
+      "about": "A virus spread by whiteflies. There is no spray that cures it; the aim is to stop it spreading.",
+      "symptoms": ["Leaves curl upward and stay small", "Yellow leaf edges", "Plants stop growing and give few fruits"],
+      "treatment": ["Pull out and destroy infected plants early", "Control whiteflies with yellow sticky traps, neem oil, or an approved whitefly insecticide used as written on the label"],
+      "prevention": ["Use resistant varieties if available", "Cover nursery plants with fine net", "Remove weeds that host whiteflies"]
+    },
+    "ur": {
+      "name": "پتا مروڑ وائرس (ییلو لیف کرل)",
+      "about": "یہ وائرس سفید مکھی سے پھیلتا ہے۔ اس کا کوئی علاج والا سپرے نہیں، مقصد اسے پھیلنے سے روکنا ہے۔",
+      "symptoms": ["پتے اوپر کی طرف مڑ جاتے ہیں اور چھوٹے رہتے ہیں", "پتوں کے کنارے پیلے", "پودا بڑھنا بند کر دیتا ہے اور پھل کم لگتا ہے"],
+      "treatment": ["متاثرہ پودے جلدی اکھاڑ کر ضائع کریں", "سفید مکھی کو پیلے چپکنے والے کارڈ، نیم کے تیل یا منظور شدہ دوا سے کنٹرول کریں اور دوا لیبل کے مطابق استعمال کریں"],
+      "prevention": ["اگر دستیاب ہوں تو مزاحمت والی اقسام لگائیں", "نرسری کو باریک جالی سے ڈھانپیں", "جڑی بوٹیاں صاف کریں جن پر سفید مکھی رہتی ہے"]
+    }
+  },
+  "Mosaic_virus": {
+    "en": {
+      "name": "Tomato Mosaic Virus",
+      "about": "A virus that spreads by touch, tools and infected seed. There is no cure.",
+      "symptoms": ["Light and dark green mottled pattern on leaves", "Leaves may be wrinkled or narrow", "Plants grow slowly"],
+      "treatment": ["Remove and destroy infected plants", "Wash hands and clean tools with soap or bleach after touching them"],
+      "prevention": ["Use clean, certified seed", "Do not smoke or use tobacco near plants", "Control aphids and remove weeds"]
+    },
+    "ur": {
+      "name": "موزیک وائرس",
+      "about": "یہ وائرس ہاتھ لگانے، اوزاروں اور متاثرہ بیج سے پھیلتا ہے۔ اس کا کوئی علاج نہیں۔",
+      "symptoms": ["پتوں پر ہلکے اور گہرے سبز رنگ کے دھبے دار نقش", "پتے جھریوں والے یا پتلے ہو سکتے ہیں", "پودا آہستہ بڑھتا ہے"],
+      "treatment": ["متاثرہ پودے نکال کر ضائع کریں", "انہیں چھونے کے بعد ہاتھ دھوئیں اور اوزار صابن یا بلیچ سے صاف کریں"],
+      "prevention": ["صاف اور تصدیق شدہ بیج استعمال کریں", "پودوں کے قریب تمباکو نوشی نہ کریں", "تیلے (ایفڈ) کو کنٹرول کریں اور جڑی بوٹیاں صاف کریں"]
+    }
+  },
+  "Healthy": {
+    "en": {
+      "name": "Healthy Leaf",
+      "about": "No disease was found on this leaf.",
+      "symptoms": [],
+      "treatment": ["No treatment needed"],
+      "prevention": ["Keep checking your plants every week", "Water at the base and keep the field clean"]
+    },
+    "ur": {
+      "name": "صحت مند پتا",
+      "about": "اس پتے پر کوئی بیماری نہیں ملی۔",
+      "symptoms": [],
+      "treatment": ["کسی علاج کی ضرورت نہیں"],
+      "prevention": ["ہر ہفتے اپنے پودوں کا معائنہ کرتے رہیں", "پانی جڑ میں دیں اور کھیت صاف رکھیں"]
+    }
+  }
+}
