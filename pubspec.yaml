@@ -1,0 +1,41 @@
+name: kisaan_ai
+description: Kisaan AI - offline tomato leaf disease diagnosis with Urdu/English advice.
+publish_to: 'none'
+version: 1.1.0+2
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  tflite_flutter: ^0.11.0      # runs the .tflite model on the phone
+  image_picker: ^1.1.2         # camera + gallery
+  image: ^4.2.0                # resize photos, draw the heatmap
+  sqflite: ^2.3.3              # scans + plants (local database)
+  path_provider: ^2.1.4        # folder for saved photos and reports
+  path: ^1.9.0
+  shared_preferences: ^2.3.2   # remembers language, name and phone
+  flutter_local_notifications: ^23.2.0  # check-up reminders
+  timezone: ^0.11.2            # times for the reminders
+  flutter_tts: ^4.2.5          # reads results aloud (Urdu / English)
+  pdf: ^3.14.0                 # makes the PDF progress report
+  share_plus: ^13.3.1          # share the report (WhatsApp, email...)
+  http: ^1.2.2                 # weather forecast (only when online)
+  firebase_core: ^5.1.0        # online accounts (only if set up)
+  firebase_auth: ^7.2.0        # email + password sign-in
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/model/kisaan_v9_cam_fp16.tflite
+    - assets/model/kisaan_app_config.json
+    - assets/advice.json
+    - assets/faq.json
+    - assets/examples/
+    - assets/demo/
