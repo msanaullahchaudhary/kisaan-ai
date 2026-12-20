@@ -22,7 +22,7 @@ import 'dart:typed_data';
 
 import 'package:flutter/services.dart' show rootBundle;
 import 'package:image/image.dart' as img;
-import 'package:tflite_flutter/tflite_flutter.dart';
+import 'package:flutter_litert/flutter_litert.dart'; // LiteRT (new name of TensorFlow Lite)
 
 import 'heatmap.dart';
 

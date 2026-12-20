@@ -109,7 +109,7 @@ The model has its own normalisation layer, so the app passes raw 0-255 pixel val
 
 | Package | What for |
 |---|---|
-| tflite_flutter | Runs the .tflite model |
+| flutter_litert | Runs the .tflite model (LiteRT, the new name of TensorFlow Lite; replaces tflite_flutter) |
 | image_picker | Camera and gallery |
 | image | Resizes photos and draws the heatmap |
 | sqflite | Database for scans and plants |

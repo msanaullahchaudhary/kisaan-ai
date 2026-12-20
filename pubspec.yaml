@@ -9,7 +9,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  tflite_flutter: ^0.11.0      # runs the .tflite model on the phone
+  flutter_litert: ^3.9.4       # runs the .tflite model on the phone (LiteRT, replaces tflite_flutter)
   image_picker: ^1.1.2         # camera + gallery
   image: ^4.2.0                # resize photos, draw the heatmap
   sqflite: ^2.3.3              # scans + plants (local database)
