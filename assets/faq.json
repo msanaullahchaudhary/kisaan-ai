@@ -1,0 +1,352 @@
+[
+ {
+  "id": "greet",
+  "kw_en": [
+   "hello",
+   "hi",
+   "salam",
+   "assalam"
+  ],
+  "kw_ur": [
+   "سلام",
+   "ہیلو"
+  ],
+  "q_en": "Hello",
+  "q_ur": "سلام",
+  "a_en": "Wa Alaikum Assalam! Ask me about a tomato disease, spraying, watering, fertilizer or how to use this app.",
+  "a_ur": "وعلیکم السلام! مجھ سے ٹماٹر کی کسی بیماری، اسپرے، پانی، کھاد یا اس ایپ کے استعمال کے بارے میں پوچھیں۔"
+ },
+ {
+  "id": "water",
+  "kw_en": [
+   "water",
+   "irrigat"
+  ],
+  "kw_ur": [
+   "پانی",
+   "آبپاشی"
+  ],
+  "q_en": "How should I water tomatoes?",
+  "q_ur": "ٹماٹر کو پانی کیسے دوں؟",
+  "a_en": "Water at the base of the plant, not on the leaves, preferably in the morning. Keep the soil moist but never standing in water. Wet leaves for a long time help blights and leaf spots spread.",
+  "a_ur": "پانی پودے کی جڑ کے پاس دیں، پتوں پر نہیں، اور بہتر ہے صبح کے وقت۔ مٹی نم رکھیں لیکن پانی کھڑا نہ ہونے دیں۔ پتے دیر تک گیلے رہیں تو جھلساؤ اور پتوں کے دھبے پھیلتے ہیں۔"
+ },
+ {
+  "id": "spraytime",
+  "kw_en": [
+   "spray",
+   "when to spray",
+   "fungicide"
+  ],
+  "kw_ur": [
+   "اسپرے",
+   "سپرے",
+   "چھڑکاؤ",
+   "دوا"
+  ],
+  "q_en": "When should I spray?",
+  "q_ur": "اسپرے کب کروں؟",
+  "a_en": "Spray early in the morning or in the evening when there is no wind, and not just before rain. Use the dose and the gap between sprays written on the label. Do not spray more often than the label says.",
+  "a_ur": "اسپرے صبح سویرے یا شام کو کریں جب ہوا نہ چل رہی ہو، اور بارش سے ذرا پہلے نہ کریں۔ لیبل پر لکھی مقدار اور دو اسپرے کے درمیان وقفہ استعمال کریں۔ لیبل سے زیادہ بار اسپرے نہ کریں۔"
+ },
+ {
+  "id": "safety",
+  "kw_en": [
+   "safe",
+   "gloves",
+   "mask",
+   "poison",
+   "harvest after"
+  ],
+  "kw_ur": [
+   "حفاظت",
+   "دستانے",
+   "ماسک",
+   "زہر"
+  ],
+  "q_en": "How do I spray safely?",
+  "q_ur": "محفوظ طریقے سے اسپرے کیسے کروں؟",
+  "a_en": "Wear gloves, a mask and long sleeves. Do not eat, drink or smoke while spraying. Wash your hands and clothes afterwards. Wait the number of days written on the label before picking the fruit. Keep pesticides away from children and food.",
+  "a_ur": "دستانے، ماسک اور پوری آستین کے کپڑے پہنیں۔ اسپرے کے دوران کچھ نہ کھائیں، پئیں یا سگریٹ نہ پئیں۔ بعد میں ہاتھ اور کپڑے دھوئیں۔ پھل توڑنے سے پہلے لیبل پر لکھے دن انتظار کریں۔ دوائیں بچوں اور کھانے سے دور رکھیں۔"
+ },
+ {
+  "id": "photo",
+  "kw_en": [
+   "photo",
+   "picture",
+   "camera",
+   "image"
+  ],
+  "kw_ur": [
+   "تصویر",
+   "فوٹو",
+   "کیمرہ",
+   "کیمرا"
+  ],
+  "q_en": "How do I take a good photo?",
+  "q_ur": "اچھی تصویر کیسے لوں؟",
+  "a_en": "Photograph ONE leaf, close up, in daylight, so the leaf fills most of the photo. Hold the phone still. Avoid strong shadow or direct sun on the camera.",
+  "a_ur": "ایک پتے کی قریب سے، دن کی روشنی میں تصویر لیں تاکہ پتا تصویر کا زیادہ حصہ بھر دے۔ فون ساکن رکھیں۔ گہرے سائے یا کیمرے پر سیدھی دھوپ سے بچیں۔"
+ },
+ {
+  "id": "red",
+  "kw_en": [
+   "red",
+   "heatmap",
+   "grad"
+  ],
+  "kw_ur": [
+   "سرخ",
+   "ہیٹ",
+   "لال"
+  ],
+  "q_en": "What does the red colour mean?",
+  "q_ur": "سرخ رنگ کا کیا مطلب ہے؟",
+  "a_en": "The red areas show where the AI model looked when it made its decision. If the red is on the spots of the leaf, the model is looking at the disease. If it is on the background, take a closer photo.",
+  "a_ur": "سرخ حصے دکھاتے ہیں کہ اے آئی ماڈل نے فیصلہ کرتے وقت کہاں دیکھا۔ اگر سرخ رنگ پتے کے دھبوں پر ہو تو ماڈل بیماری کو دیکھ رہا ہے۔ اگر پس منظر پر ہو تو قریب سے تصویر لیں۔"
+ },
+ {
+  "id": "conf",
+  "kw_en": [
+   "confidence",
+   "sure",
+   "percent",
+   "not sure"
+  ],
+  "kw_ur": [
+   "یقین",
+   "فیصد"
+  ],
+  "q_en": "What does \"confidence\" mean?",
+  "q_ur": "\"یقین\" کا کیا مطلب ہے؟",
+  "a_en": "Confidence shows how sure the model is. Below 70% the app says \"Not sure\" instead of guessing, and asks for a clearer photo.",
+  "a_ur": "یقین بتاتا ہے کہ ماڈل کتنا پُر یقین ہے۔ 70 فیصد سے کم ہو تو ایپ اندازہ لگانے کے بجائے \"یقین نہیں\" کہتی ہے اور صاف تصویر مانگتی ہے۔"
+ },
+ {
+  "id": "nottomato",
+  "kw_en": [
+   "other plant",
+   "other crop",
+   "chilli",
+   "potato",
+   "not tomato",
+   "brinjal"
+  ],
+  "kw_ur": [
+   "دوسرا پودا",
+   "مرچ",
+   "آلو",
+   "بینگن",
+   "دوسری فصل"
+  ],
+  "q_en": "Does it work on other crops?",
+  "q_ur": "کیا یہ دوسری فصلوں پر کام کرتی ہے؟",
+  "a_en": "No. Kisaan AI is trained for tomato leaves only. For other plants it tries to say \"This does not look like a tomato leaf\". More crops are planned for the future.",
+  "a_ur": "نہیں۔ کسان اے آئی صرف ٹماٹر کے پتوں کے لیے تیار کی گئی ہے۔ دوسرے پودوں پر یہ \"یہ ٹماٹر کا پتا نہیں لگتا\" کہنے کی کوشش کرتی ہے۔ مستقبل میں مزید فصلیں شامل کرنے کا منصوبہ ہے۔"
+ },
+ {
+  "id": "offline",
+  "kw_en": [
+   "internet",
+   "offline",
+   "data",
+   "signal"
+  ],
+  "kw_ur": [
+   "انٹرنیٹ",
+   "آف لائن",
+   "سگنل"
+  ],
+  "q_en": "Do I need internet?",
+  "q_ur": "کیا انٹرنیٹ چاہیے؟",
+  "a_en": "No. Scanning, advice, my plants, reminders, this helper and the calculator all work without internet. Only signing in to an online account needs internet.",
+  "a_ur": "نہیں۔ معائنہ، مشورہ، میرے پودے، یاددہانیاں، یہ مددگار اور کیلکولیٹر سب انٹرنیٹ کے بغیر چلتے ہیں۔ صرف آن لائن اکاؤنٹ میں سائن ان کے لیے انٹرنیٹ چاہیے۔"
+ },
+ {
+  "id": "plants",
+  "kw_en": [
+   "progress",
+   "my plants",
+   "report",
+   "better",
+   "track"
+  ],
+  "kw_ur": [
+   "پیش رفت",
+   "رپورٹ",
+   "میرے پودے",
+   "بہتر"
+  ],
+  "q_en": "How do I follow a plant?",
+  "q_ur": "کسی پودے کی صحت کیسے دیکھوں؟",
+  "a_en": "Open \"My plants\", add the plant, then use \"Scan this plant\" every few days. The app draws a chart of the affected area and can share a PDF report by WhatsApp or email.",
+  "a_ur": "\"میرے پودے\" کھولیں، پودا شامل کریں، پھر ہر چند دن بعد \"اس پودے کا معائنہ کریں\" دبائیں۔ ایپ متاثرہ حصے کا چارٹ بناتی ہے اور پی ڈی ایف رپورٹ واٹس ایپ یا ای میل سے بھیج سکتی ہے۔"
+ },
+ {
+  "id": "remind",
+  "kw_en": [
+   "reminder",
+   "notification",
+   "alarm"
+  ],
+  "kw_ur": [
+   "یاددہانی",
+   "نوٹیفکیشن",
+   "الارم"
+  ],
+  "q_en": "How do reminders work?",
+  "q_ur": "یاددہانی کیسے کام کرتی ہے؟",
+  "a_en": "After you scan a saved plant, the phone reminds you to photograph it again: after 3 days if it is sick, after 7 days if it is healthy.",
+  "a_ur": "محفوظ پودے کا معائنہ کرنے کے بعد فون آپ کو دوبارہ تصویر لینے کی یاد دلاتا ہے: بیمار ہو تو 3 دن بعد، صحت مند ہو تو 7 دن بعد۔"
+ },
+ {
+  "id": "fert",
+  "kw_en": [
+   "fertilizer",
+   "fertiliser",
+   "urea",
+   "dap",
+   "sop",
+   "khad"
+  ],
+  "kw_ur": [
+   "کھاد",
+   "یوریا",
+   "ڈی اے پی",
+   "پوٹاش"
+  ],
+  "q_en": "How much fertilizer should I use?",
+  "q_ur": "کتنی کھاد ڈالوں؟",
+  "a_en": "Use the Fertilizer calculator on the Home screen. It turns a dose into bags of DAP, urea and SOP for your field. The best dose comes from a soil test.",
+  "a_ur": "ہوم اسکرین پر کھاد کیلکولیٹر استعمال کریں۔ یہ مقدار کو آپ کے کھیت کے لیے ڈی اے پی، یوریا اور ایس او پی کی بوریوں میں بدل دیتا ہے۔ بہترین مقدار مٹی کے تجزیے سے معلوم ہوتی ہے۔"
+ },
+ {
+  "id": "space",
+  "kw_en": [
+   "spacing",
+   "distance",
+   "crowd",
+   "air"
+  ],
+  "kw_ur": [
+   "فاصلہ",
+   "ہوا"
+  ],
+  "q_en": "How far apart should plants be?",
+  "q_ur": "پودوں میں کتنا فاصلہ ہو؟",
+  "a_en": "Leave enough space for air to move between plants and remove extra lower leaves. Leaves then dry faster, which slows most fungal diseases.",
+  "a_ur": "پودوں کے درمیان اتنا فاصلہ رکھیں کہ ہوا گزر سکے اور نیچے کے فالتو پتے نکال دیں۔ اس سے پتے جلد سوکھتے ہیں اور زیادہ تر پھپھوندی والی بیماریاں سست ہو جاتی ہیں۔"
+ },
+ {
+  "id": "rotate",
+  "kw_en": [
+   "rotation",
+   "next season",
+   "same field"
+  ],
+  "kw_ur": [
+   "اگلے سال",
+   "اگلی فصل",
+   "فصلوں کی تبدیلی"
+  ],
+  "q_en": "Can I grow tomato in the same field again?",
+  "q_ur": "کیا اسی کھیت میں دوبارہ ٹماٹر لگا سکتا ہوں؟",
+  "a_en": "It is better not to. Grow a different crop (not potato, chilli or brinjal) for at least one season, because many tomato diseases stay in the soil and old plant parts.",
+  "a_ur": "بہتر ہے نہ لگائیں۔ کم از کم ایک موسم کوئی اور فصل لگائیں (آلو، مرچ یا بینگن نہیں)، کیونکہ ٹماٹر کی کئی بیماریاں مٹی اور پرانے پودوں کے حصوں میں رہ جاتی ہیں۔"
+ },
+ {
+  "id": "whitefly",
+  "kw_en": [
+   "whitefly",
+   "white fly",
+   "insect",
+   "virus spread"
+  ],
+  "kw_ur": [
+   "سفید مکھی",
+   "کیڑے",
+   "کیڑا"
+  ],
+  "q_en": "How do viruses spread?",
+  "q_ur": "وائرس کیسے پھیلتا ہے؟",
+  "a_en": "Leaf curl virus is spread by whitefly. There is no spray that cures a virus. Remove badly infected plants, control whitefly (yellow sticky traps help), and use resistant varieties and healthy seedlings.",
+  "a_ur": "پتا مروڑ وائرس سفید مکھی سے پھیلتا ہے۔ کوئی اسپرے وائرس کا علاج نہیں کرتا۔ بہت متاثرہ پودے نکال دیں، سفید مکھی کو قابو کریں (پیلے چپکنے والے کارڈ مدد دیتے ہیں)، اور بیماری برداشت کرنے والی اقسام اور صحت مند پنیری لگائیں۔"
+ },
+ {
+  "id": "nursery",
+  "kw_en": [
+   "seed",
+   "nursery",
+   "seedling",
+   "variety"
+  ],
+  "kw_ur": [
+   "بیج",
+   "نرسری",
+   "پنیری",
+   "قسم"
+  ],
+  "q_en": "Which seedlings should I plant?",
+  "q_ur": "کون سی پنیری لگاؤں؟",
+  "a_en": "Buy seed or seedlings from a trusted source, choose varieties recommended for your area, and plant only strong, spot-free seedlings.",
+  "a_ur": "بیج یا پنیری قابلِ اعتماد جگہ سے خریدیں، اپنے علاقے کے لیے تجویز کردہ اقسام چنیں، اور صرف مضبوط اور بغیر دھبوں والی پنیری لگائیں۔"
+ },
+ {
+  "id": "leaves",
+  "kw_en": [
+   "remove leaves",
+   "burn",
+   "sick leaves",
+   "dispose"
+  ],
+  "kw_ur": [
+   "پتے نکال",
+   "ضائع",
+   "جلا"
+  ],
+  "q_en": "What do I do with sick leaves?",
+  "q_ur": "بیمار پتوں کا کیا کروں؟",
+  "a_en": "Pick badly spotted leaves and take them out of the field. Bury or destroy them; do not leave them on the ground or put them in compost.",
+  "a_ur": "زیادہ دھبوں والے پتے توڑ کر کھیت سے باہر لے جائیں۔ انہیں دبا دیں یا تلف کر دیں؛ زمین پر یا کھاد کے ڈھیر میں نہ چھوڑیں۔"
+ },
+ {
+  "id": "severity",
+  "kw_en": [
+   "severity",
+   "mild",
+   "moderate",
+   "severe",
+   "affected area"
+  ],
+  "kw_ur": [
+   "شدت",
+   "ہلکی",
+   "شدید",
+   "متاثرہ"
+  ],
+  "q_en": "What do mild, moderate and severe mean?",
+  "q_ur": "ہلکی، درمیانی اور شدید کا کیا مطلب ہے؟",
+  "a_en": "They come from the estimated affected area in the photo: below 15% is mild, 15-35% moderate, above 35% severe. It is an estimate to help you compare scans, not an exact measurement.",
+  "a_ur": "یہ تصویر میں متاثرہ حصے کے اندازے سے آتے ہیں: 15 فیصد سے کم ہلکی، 15 سے 35 فیصد درمیانی، 35 فیصد سے زیادہ شدید۔ یہ معائنوں کا موازنہ کرنے کے لیے اندازہ ہے، بالکل درست پیمائش نہیں۔"
+ },
+ {
+  "id": "expert",
+  "kw_en": [
+   "expert",
+   "officer",
+   "help",
+   "contact",
+   "doctor"
+  ],
+  "kw_ur": [
+   "ماہر",
+   "افسر",
+   "مدد",
+   "رابطہ"
+  ],
+  "q_en": "Who can I ask for more help?",
+  "q_ur": "مزید مدد کس سے لوں؟",
+  "a_en": "Contact your local agriculture extension officer (Mehkma Zarat). You can share your plant's PDF report with them from \"My plants\".",
+  "a_ur": "اپنے مقامی محکمہ زراعت (توسیع) کے افسر سے رابطہ کریں۔ آپ \"میرے پودے\" سے اپنے پودے کی پی ڈی ایف رپورٹ انہیں بھیج سکتے ہیں۔"
+ }
+]
